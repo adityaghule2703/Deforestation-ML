@@ -1,0 +1,88 @@
+body {
+  background: #e7ffe7;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.container {
+  max-width: 950px;
+  margin: auto;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+h1 {
+  color: #155a32;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 35px;
+}
+
+.upload-section {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.upload-box {
+  background: #fff;
+  padding: 20px;
+  width: 260px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+.upload-box:hover {
+  transform: translateY(-3px);
+}
+
+.upload-box p {
+  font-weight: bold;
+}
+
+.upload-box img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: 2px solid #2b7a4b;
+}
+
+.analyze-btn {
+  margin-top: 40px;
+  padding: 14px 35px;
+  background: #2b7a4b;
+  border: none;
+  color: white;
+  border-radius: 30px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.analyze-btn:hover {
+  background: #1d5c36;
+}
+
+.result {
+  margin-top: 30px;
+  font-size: 24px;
+  color: #0a421a;
+  font-weight: bold;
+}
+
+.heatmap-box {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.heatmap-img {
+  width: 460px;
+  border-radius: 10px;
+  border: 3px solid #8a0000;
+}

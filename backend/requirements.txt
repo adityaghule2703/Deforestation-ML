@@ -1,0 +1,9 @@
+torch
+torchvision
+fastapi
+uvicorn
+pillow
+opencv-python-headless
+tqdm
+scikit-learn
+matplotlib
